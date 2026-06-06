@@ -3,7 +3,7 @@ defaults:
   - benchmark: mtil
 
 log_wandb: False
-wandb_project: cheem-refactor
+wandb_project: cheem
 wandb_username: <USERNAME>
 wandb_group: null
 output_dir: artifacts_test
