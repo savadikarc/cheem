@@ -1,0 +1,27 @@
+cheem_component: attn_proj
+drop_path: 0.25
+normalize_similarities: True
+explore_probability: 0.3
+running_mean_epochs: 1
+img_size: 224
+mean_key: mean
+
+num_clusters: 5
+
+batch_size: 64
+workers: 4
+epochs: 20
+
+log_interval: 100
+
+optim:
+  opt: adamw
+  opt_betas: [0.9, 0.999]
+  weight_decay: 0.0
+  momentum: 0.9
+  sched: cosine
+  lr: 0.001
+  warmup_lr: 1e-4
+  warmup_epochs: 5
+  min_lr: 1e-6
+  epochs: 20

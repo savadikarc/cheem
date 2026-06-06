@@ -1,0 +1,24 @@
+# Ignore everything
+*
+
+# Except for this files
+!.gitignore
+!imagenet-r_meta
+
+!imagenet-r_meta/imagenet-r_test.yaml
+!imagenet-r_meta/imagenet-r_train.yaml
+
+!imagenet-r_meta/seq
+!imagenet-r_meta/seq/10
+!imagenet-r_meta/seq/10/seq1.yaml
+!imagenet-r_meta/seq/10/seq2.yaml
+!imagenet-r_meta/seq/10/seq3.yaml
+!imagenet-r_meta/seq/10/seq4.yaml
+!imagenet-r_meta/seq/10/seq5.yaml
+
+!imagenet-r_meta/seq/20
+!imagenet-r_meta/seq/20/seq1.yaml
+!imagenet-r_meta/seq/20/seq2.yaml
+!imagenet-r_meta/seq/20/seq3.yaml
+!imagenet-r_meta/seq/20/seq4.yaml
+!imagenet-r_meta/seq/20/seq5.yaml

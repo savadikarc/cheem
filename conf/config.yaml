@@ -1,0 +1,17 @@
+defaults:
+  - _self_
+  - benchmark: mtil
+
+log_wandb: False
+wandb_project: cheem-refactor
+wandb_username: <USERNAME>
+wandb_group: null
+output_dir: artifacts_test
+task_idx: -1
+seed: 42
+model: vit_base_patch16_224
+checkpoint: null
+unit_test: False
+load_single_task: False
+exp_name: null
+root_dir: null

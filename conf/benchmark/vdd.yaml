@@ -1,0 +1,46 @@
+cache_root: data/cache/vdd
+val_ratio: 0.1
+
+task_config:
+  imagenet:
+    root: data/imagenet
+    num_classes: 1000
+  cifar100:
+    root: data/vdd/hi-res/cifar100
+    num_classes: 100
+  aircraft:
+    root: data/MTIL/fgvc-aircraft-2013b
+    num_classes: 100
+  daimlerpedcls:
+    root: data/vdd
+    num_classes: 2
+  dtd:
+    root: data/MTIL/dtd
+    num_classes: 47
+  gtsrb:
+    root: data/vdd/hi-res/gtsrb
+    num_classes: 43
+  omniglot:
+    root: data/vdd
+    num_classes: 1623
+  svhn:
+    root: data/vdd/hi-res/svhn
+    num_classes: 10
+  ucf101:
+    root: data/vdd
+    num_classes: 101
+  vgg-flowers:
+    root: data/MTIL/vgg-flowers
+    num_classes: 102
+
+task_order:
+  - imagenet
+  - cifar100
+  - daimlerpedcls
+  - omniglot
+  - svhn
+  - ucf101
+  - gtsrb
+  - vgg-flowers
+  - aircraft
+  - dtd

@@ -1,0 +1,55 @@
+root: data/MTIL
+cache_root: data/cache/MTIL
+val_ratio: 0.1
+
+task_config:
+  imagenet:
+    num_classes: 1000
+    root: data/imagenet
+  aircraft:
+    num_classes: 100
+    root: fgvc-aircraft-2013b
+  dtd:
+    num_classes: 47
+    root: dtd
+  vgg-flowers:
+    num_classes: 102
+    root: vgg-flowers
+  caltech-101:
+    num_classes: 101
+    root: caltech-101
+  eurosat:
+    num_classes: 10
+    root: eurosat
+  food-101:
+    num_classes: 101
+    root: food-101
+  oxford-pets:
+    num_classes: 37
+    root: oxford-pets
+  stanfordcars:
+    num_classes: 196
+    root: stanfordcars
+  mnist:
+    num_classes: 10
+    root: mnist
+  sun397:
+    num_classes: 397
+    root: sun397
+  cifar100:
+    num_classes: 100
+    root: cifar100
+
+task_order:
+  - imagenet
+  - aircraft
+  - caltech-101
+  - cifar100
+  - dtd
+  - eurosat
+  - vgg-flowers
+  - food-101
+  - mnist
+  - oxford-pets
+  - stanfordcars
+  - sun397

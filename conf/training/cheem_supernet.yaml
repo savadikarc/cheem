@@ -1,0 +1,61 @@
+cheem_component: attn_proj
+explore_probability: 0.3
+drop_path: 0.0
+normalize_similarities: True
+running_mean_epochs: 1
+img_size: 224
+mean_key: mean
+
+primitive_op_kwargs:
+  reuse:
+    name: identity
+
+  adapt:
+    name: lora
+    rank: 32
+    alpha: 64
+
+  new:
+    name: linear
+    transfer: False
+
+  skip:
+    name: zero
+
+num_clusters: 5
+
+batch_size: 64
+workers: 4
+epochs: 50
+
+log_interval: 100
+
+optim:
+  opt: adamw
+  opt_betas: [0.9, 0.999]
+  weight_decay: 0.0
+  momentum: 0.9
+  sched: cosine
+  lr: 0.001
+  warmup_lr: 1e-4
+  warmup_epochs: 5
+  min_lr: 1e-6
+  epochs: 50
+
+evolutionary_search:
+  max_epochs: 10
+  select_num: 25
+  population_num: 25
+  m_prob: 0.1
+  crossover_num: 15
+  mutation_num: 15
+  flops_limit: 1000
+  max_train_iters: 200
+  max_test_iters: 40
+  batch_size: 512
+  seed: 42
+  explore_probability: 0.5
+  fitness_criteria:
+    - top1
+    - size
+  error_tolerence: 0.02
